@@ -1,5 +1,7 @@
 # AIMS5702 Quiz 2 — weekend ONNX, PyCUDA and Triton triad contract (28–29 November)
 
+**Actual Sunday 29 Nov outcome:** see [reported continuation](../quiz2_gpu_triton_continuation_2026_11_29.md). CUDA ceil division and 2D wrapper improved; guard and `SourceModule` needed remediation. Triton 1D/2D built with mostly correct mechanics but residual mask syntax/API slips; GEMM guided only; **ONNX code and FlashAttention still unattempted**. The Sunday triad was a *target*, not a verified completion. Monday/Tuesday follow-ups are short FlashAttention concepts + ONNX teaching/cold scaffold + compact GPU retrieval. **FlashAttention coding reportedly excluded; Triton matrix multiplication was taught, not excluded**.
+
 **Actual Saturday 28 Nov outcome:** GPU concepts and extensive 1D/2D PyCUDA done, but integrated ceiling-division error remains; Triton only introduced, FlashAttention not covered, ONNX code not attempted. See [reported evidence](../quiz2_gpu_concepts_pycuda_2026_11_28.md). **Sunday should prioritise a short CUDA recall, Triton, and ONNX; FlashAttention conceptual teaching follows as capacity allows.** Do not mislabel the GPU tutor's local CP01–04 as master tensor patterns.
 
 **Why:** the lecturer flagged these as the likely focus of **three out of five coding questions**, so the coordinator moved them forward from Mon/Tue to the Sat/Sun workshop. This is a **priority inference from lecturer hints**, not confirmed questions or exact marks.

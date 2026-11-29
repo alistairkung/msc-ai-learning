@@ -1,8 +1,20 @@
 # Learning State — Current Handover
 
-_Last maintained: 2026-11-28. Learning evidence through 2026-11-28._
+_Last maintained: 2026-11-29. Learning evidence through 2026-11-29._
 
 Read `SESSION_WORKFLOW.md` and `TUTORING_CALIBRATION.md`. `learning_progress.yaml` is the structured projection, not a transcript. Midterm evidence: `lesson_logs/aims5701/midterm_revision_2026_11_14_15.md`. **Exact new-chat tutoring instructions:** `lesson_logs/aims5701/tutoring_handover_2026_11_15.md`.
+
+## Current handover — 29 Nov (AIMS5702 Triton and CUDA continuation)
+
+**Source:** [29 Nov GPU continuation log](lesson_logs/aims5702/quiz2_gpu_triton_continuation_2026_11_29.md), based on learner-supplied tutor handover, static code review only (no CUDA/Triton execution). **CP17/CP18** now have delayed cold correct 1D/2D **ceiling-division expressions**, correct 2D row/col flattening and computation, plus a **completely correct cold 2D PyCUDA Python wrapper**; excess-thread counts partial, and the *kernel* originally omitted the bound guard and later wrote incorrect inequalities until teaching. `SourceModule`/`.get_function` were reproduced **after teaching**, not cold. Do not call the full kernel+wrapper cold-complete.
+
+**CP19 Triton:** strong progress on 1D and 2D vectorised indexing, masks, loads/stores, launch grids and arithmetic, following explanation/repair. A 1D scaled-subtraction kernel was correctly reconstructed; its wrapper confused `tl.cdiv` with `triton.cdiv`. A final fused 1D kernel was correct **after tutor revealed corrections**; wrapper independent. Complete 2D elementwise code was *nearly* correct but had a missing mask parenthesis, plus occasional indentation/name slips. Not yet a wholly clean first-attempt integrated submission. Use `R,S,BR,BC` notation and **three-line row_mask/col_mask** to minimise errors.
+
+**CP20 Triton matrix multiplication:** Assignment 5 Problem D completed as **guided worked example** only; `BN=triton.next_power_of_2(N)`, `b.T.contiguous()`, `products=a[:,None,:]*bt[None,:,:]`, `tl.sum(axis=2)` and shapes were taught, **not independently reproduced cold**. **CP22 FlashAttention concepts remain untaught**; FlashAttention kernel implementation is reportedly excluded. **CP16 ONNX export/verification coding still unattempted**. No GPU question-bank AQ IDs independently attempted or live GPU code run.
+
+**Next:** FlashAttention conceptual lesson (brief, no kernel), ONNX export/verification code workshop, one short delayed CUDA kernel/guard/compilation check and one clean 2D Triton check. Protect **Monday FC/CNN shapes and parameter counting**, Tuesday Transformer-focused lecture review, and Wednesday timed mock. No broad CUDA/Triton reboot; fatigue was reported late Sunday, so set bounded sessions.
+
+---
 
 ## Current handover — 28 Nov (AIMS5702 Quiz 2 GPU teaching and PyCUDA)
 

@@ -2,6 +2,21 @@
 
 This is a prioritisation and tracking grid, **not automatic mastery**. The audited study inventory remains **45 conceptual competency families + 23 coding/reasoning patterns** grouped from the 699-entry syllabus audit. For new preselected atomic IDs use the original master audit where available.
 
+## Actual evidence ledger — 29 Nov GPU continuation
+
+**Source:** [29 Nov GPU/Triton handover](../quiz2_gpu_triton_continuation_2026_11_29.md). Static code review, not actual GPU execution; don't infer exact tested AQ questions or delayed mastery.
+
+| Master CP | What was demonstrated | Still unresolved |
+|---|---|---|
+| **CP17/CP18 — 1D/2D CUDA and PyCUDA** | Correct cold ceiling-division expression, 2D row/col flattened index and computation, and entirely correct **2D Python wrapper** | Complete kernel bounds guard was wrong/omitted until guided; first retrieval of `SourceModule`/`.get_function` failed (then repaired); unused-thread arithmetic partial |
+| **CP19 — Triton elementwise (1D/2D)** | Mask/load/store/offsets/launch and computation reconstructed extensively; final fused 1D code corrected after teaching; 2D independent almost correct | `tl.cdiv` vs `triton.cdiv`, combined-mask parentheses, naming/indentation; clean end-to-end cold code still needed |
+| **CP20 — Triton GEMM** | Guided Assignment 5 Problem D numerical example, `BN` power-of-two, shapes and `tl.sum(axis=2)` explained | No independent kernel/wrapper; even broadcasting/reduction fragments untested cold |
+| **CP21 — GPU memory** | Previous fusion/warp work retained | Coalescing, cache vs shared and component distinctions need brief review |
+| **CP22 — FlashAttention** | **Untaught** | Lecture concepts only; implementation reportedly excluded |
+| **CP16 — ONNX** | **No coding evidence** | Export+runtime verification scaffold required |
+
+**Next:** FlashAttention conceptual study, ONNX coding, short CUDA guard/compiler and clean 2D Triton retrieval; preserve FC/CNN shape/parameter and Transformer lecture-deck targets. Tutor-local exercise labels never replace master CP IDs.
+
 ## Actual evidence ledger — 28 Nov update
 
 **Source:** [28 Nov reported GPU teaching and PyCUDA coding handover](../quiz2_gpu_concepts_pycuda_2026_11_28.md). This is *self-reported tutoring evidence*, graded statically rather than compiled/executed on a GPU. Original lecture/audit coverage counts are unchanged.
@@ -22,9 +37,9 @@ This is a prioritisation and tracking grid, **not automatic mastery**. The audit
 
 - **27 Nov:** CP01–03 tensor consolidation *reported* in user handover (mixed transfer 4/5 cold; final `argmax` repair guided); CP04 interpolation deprioritised. Teach ethics EU/HK/China and begin altered-attendance daily drills.
 - **28 Nov ACTUAL:** GPU conceptual teaching and substantial 1D/2D CP17/18 PyCUDA coding; late integrated **ceiling-division failure**, independent `SourceModule` not tested. ONNX not done; Triton intro only; FlashAttention untouched.
-- **29 Nov revised:** 10–15 min CUDA ceiling-division + integration check; **CP19 Triton** masks/load/store/launch with cold attempt; **CP16 ONNX** export/verification intro and cold blanks if capacity; CP22 FlashAttention conceptual lesson. Sunday triad remains a **target, not claimed mastery**.
-- **30 Nov:** **CP05–11 foundational layers** (preserved); mandatory **2 independent unfamiliar FC network worksheets + 2 independent CNN→pool→flatten→FC network worksheets**, with per-layer shapes/weight/bias/parameter counts; stable softmax, cross-entropy, training loop (time permitting).
-- **1 Dec:** **CP12–15 Transformer conceptual slide review** (user says rusty), ONNX if still untested, and brief delayed CP17/18/19 + FC/CNN retrieval. Preserve A05 and lecture scope rather than broad novel implementation.
+- **29 Nov ACTUAL:** CUDA ceiling division and 2D Python wrapper independently correct, kernel guard corrected after teaching. Triton 1D/2D code extensively practised with minor API/syntax errors; CP20 matrix multiplication taught via worked example. **FlashAttention (CP22) and ONNX coding (CP16) NOT attempted**.
+- **30 Nov:** **CP05–11 foundational layers** (preserved); add a separate bounded ONNX export/verification session and short FlashAttention conceptual lesson if energy permits; mandatory **2 independent unfamiliar FC network worksheets + 2 independent CNN→pool→flatten→FC network worksheets**, with per-layer shapes/weight/bias/parameter counts; stable softmax, cross-entropy, training loop (time permitting).
+- **1 Dec:** **CP12–15 Transformer conceptual slide review** (user says rusty), finish ONNX/FlashAttention if still untested, and brief delayed CUDA integrated kernel / 2D Triton syntax + FC/CNN retrieval. Preserve lecture scope and limit broad GEMM implementation.
 - **2 Dec:** full 60-min exam-shaped mock; 3 Dec light recall/assessment.
 
 ## Mandatory weight and output checkpoints (retained, moved to Monday)
