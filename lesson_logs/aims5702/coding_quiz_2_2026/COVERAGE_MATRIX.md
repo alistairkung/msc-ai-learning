@@ -2,6 +2,12 @@
 
 This is a prioritisation and tracking grid, **not automatic mastery**. The audited study inventory remains **45 conceptual competency families + 23 coding/reasoning patterns** grouped from the 699-entry syllabus audit. For new preselected atomic IDs use the original master audit where available.
 
+## Evening evidence update — 30 Nov CNN review
+
+[Full tutor record and solved network](../quiz2_cnn_evening_2026_11_30.md). L05 essential convolution/multichannel/channel conventions, pooling/flatten, linear/parameter counting, ResNet/U-Net, segmentation/classification and transfer-learning topics **taught**. Unfamiliar complete network **9,581 total params independently correct**, but first-attempt per-layer shape/weight syntax needed explanations during the sequence. **Not a blind end-to-end calculation pass**; no CNN attendance MCQ IDs used.
+
+**Still needed:** one short fresh whole-network cold CNN worksheet; FC-only changed example only if capacity, especially `(C_out,C_in,K_h,K_w)`, batch-v-channel dimension and spatial `+1`. ResNet gradient concept only taught. **No repeat full L05 teaching**.
+
 ## Actual evidence ledger — 30 Nov ONNX, FlashAttention, L09 MCQs
 
 [Full 30 Nov attempt-level report and all 27 used bank IDs](../quiz2_onnx_flashattention_gpu_mcq_2026_11_30.md). All coding reviewed statically, not executed; sequential MCQs had feedback after each attempt, so 26/27 first-submission correct is **not** a blind mock.
@@ -52,7 +58,7 @@ This is a prioritisation and tracking grid, **not automatic mastery**. The audit
 - **27 Nov:** CP01–03 tensor consolidation *reported* in user handover (mixed transfer 4/5 cold; final `argmax` repair guided); CP04 interpolation deprioritised. Teach ethics EU/HK/China and begin altered-attendance daily drills.
 - **28 Nov ACTUAL:** GPU conceptual teaching and substantial 1D/2D CP17/18 PyCUDA coding; late integrated **ceiling-division failure**, independent `SourceModule` not tested. ONNX not done; Triton intro only; FlashAttention untouched.
 - **29 Nov ACTUAL:** CUDA ceiling division and 2D Python wrapper independently correct, kernel guard corrected after teaching. Triton 1D/2D code extensively practised with minor API/syntax errors; CP20 matrix multiplication taught via worked example. **FlashAttention (CP22) and ONNX coding (CP16) NOT attempted**.
-- **30 Nov ACTUAL:** ONNX export/verification taught (integrated cold partial), FlashAttention MCQ concept checked 6/6, **27 L09 MCQs 26/27 first responses**. FC/CNN full-network math and architecture review **not done**; mandatory **2 independent unfamiliar FC network worksheets + 2 independent CNN→pool→flatten→FC network worksheets**, with per-layer shapes/weight/bias/parameter counts; stable softmax, cross-entropy, training loop (time permitting).
+- **30 Nov ACTUAL (including evening):** ONNX export/verification taught (integrated cold partial), FlashAttention concept 6/6, **27 L09 MCQs 26/27**. CNN essentials and **one feedback-assisted full CNN network** completed (total 9,581 cold correct); **blind CNN + separate FC-only calculation not yet done**; mandatory **2 independent unfamiliar FC network worksheets + 2 independent CNN→pool→flatten→FC network worksheets**, with per-layer shapes/weight/bias/parameter counts; stable softmax, cross-entropy, training loop (time permitting).
 - **1 Dec updated:** **FC/CNN full-network numerics first** (at least 1 unseen FC + 1 CNN), L06 Transformer concepts weighted for rustiness, **short ONNX + CUDA 1D/2D + Triton 1D/2D cold checks**, CP20 key GEMM fragments and Tensor Core/ALU recall if capacity. FlashAttention **done at MCQ level**; no retutorial.
 - **2 Dec:** full 60-min exam-shaped mock; 3 Dec light recall/assessment.
 

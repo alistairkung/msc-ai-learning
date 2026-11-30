@@ -8,12 +8,12 @@ meta:
   repository: alistairkung/msc-ai-learning
   source_ref: 990ac3d2e8c5f458b49bac445cb5c30c0c0274b1
   review_note: >-
-    30 Nov AIMS5702 ONNX taught with partial independent integrated code;
-    27/27 L09 technical attendance items used, 26/27 first-submission
-    correct in sequential practice (not blind). FlashAttention MCQ
-    concepts covered (6/6), CNN/FC calculations deferred.
-    ONNX full code, CNN and Transformer plus GPU delayed code remain.
-    No structured topic mastery statuses promoted.
+    30 Nov AIMS5702 ONNX cold integrated code partial, FlashAttention
+    concepts covered (6/6), all 27 L09 MCQs attempted (26/27
+    sequential first submissions). Evening CNN lesson and one full
+    network calculation completed with feedback (correct 9581 total).
+    Blind integrated CNN, FC-only transfer, Transformer review and cold
+    ONNX/GPU code are still unverified. No mastery statuses promoted.
   stale_after_days: 21
 sources:
   aims5701_readiness_20261125:
@@ -24,7 +24,10 @@ sources:
     sha: 56eb618feba0a821648b4530429d0ef3287f5771
   state:
     path: LEARNING_STATE.md
-    sha: 0397232e7b4d23dd04c564c9a342b056e345b9a1
+    sha: 94164f0fdd21b6aa30f91cf197ce55413fbfd5a8
+  aims5702_cnn_evening_20261130:
+    path: lesson_logs/aims5702/quiz2_cnn_evening_2026_11_30.md
+    sha: 3323158d053d1aedeb08efd12f9b8e0e409198da
   aims5702_onnx_gpu_mcq_20261130:
     path: lesson_logs/aims5702/quiz2_onnx_flashattention_gpu_mcq_2026_11_30.md
     sha: 8906d4e4bc3bceff88568d5c34c6b5ff03fd1903

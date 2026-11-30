@@ -4,6 +4,14 @@ _Last maintained: 2026-11-30. Learning evidence through 2026-11-30._
 
 Read `SESSION_WORKFLOW.md` and `TUTORING_CALIBRATION.md`. `learning_progress.yaml` is the structured projection, not a transcript. Midterm evidence: `lesson_logs/aims5701/midterm_revision_2026_11_14_15.md`. **Exact new-chat tutoring instructions:** `lesson_logs/aims5701/tutoring_handover_2026_11_15.md`.
 
+## Evening update — 30 Nov (AIMS5702 CNN essential review completed)
+
+[Full CNN evening evidence](lesson_logs/aims5702/quiz2_cnn_evening_2026_11_30.md). Despite reported physical/mental exhaustion, learner completed essential L05 convolution, channels, padding, pooling, flatten, FC and parameter counting, plus ResNet/U-Net, segmentation and transfer-learning concepts. In a **new network solved with feedback between layers**, learner independently computed **9,581 total parameters** for Conv1 156 + Conv2 660 + Linear1 8,660 + Linear2 105; independently recalled convolution arithmetic, flatten and linear layer counts, U-Net high-resolution skips and classifier-head replacement. **Not a fully cold integrated whole-network pass:** early mistakes in conv stored-weight order `(C_out,C_in,K_h,K_w)`, activation batch/channel order and spatial output `+1` placement required explanation. ResNet shortcut gradients taught but not independently checked. **No CNN bank IDs used**, no PyTorch executed.
+
+**Tuesday revision:** no second full CNN lesson. One short delayed all-layers cold CNN worksheet and a brief FC-only transfer if energy permits. Preserve Transformer conceptual review and short independent ONNX/PyCUDA/Triton checks; Triton GEMM optional. The student ended tonight due to exhaustion. Do not enlarge Tuesday to compensate.
+
+---
+
 ## Current handover — 30 Nov (AIMS5702 ONNX, FlashAttention, GPU MCQs and CNN deferral)
 
 **Source:** [30 Nov ONNX/FlashAttention/GPU MCQ handover](lesson_logs/aims5702/quiz2_onnx_flashattention_gpu_mcq_2026_11_30.md), reported dedicated tutor assessment. **CP16 ONNX taught and independently attempted but integrated code *partial/non-executable***: export positional API, four lecturer configs, named I/O, dynamic axes, ONNX validation, reference inference and `assert_allclose` largely recalled cold, but missed commas/`=` syntax, CPUExecutionProvider, `session.run` `[0]`, consistent session variable, current question graph names and random test batch. Targeted repairs successful **after teaching**; **one new cold full scaffold Tuesday**. Static review only, no ONNX export executed.
