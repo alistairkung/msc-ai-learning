@@ -1,8 +1,20 @@
 # Learning State — Current Handover
 
-_Last maintained: 2026-11-29. Learning evidence through 2026-11-29._
+_Last maintained: 2026-11-30. Learning evidence through 2026-11-30._
 
 Read `SESSION_WORKFLOW.md` and `TUTORING_CALIBRATION.md`. `learning_progress.yaml` is the structured projection, not a transcript. Midterm evidence: `lesson_logs/aims5701/midterm_revision_2026_11_14_15.md`. **Exact new-chat tutoring instructions:** `lesson_logs/aims5701/tutoring_handover_2026_11_15.md`.
+
+## Current handover — 30 Nov (AIMS5702 ONNX, FlashAttention, GPU MCQs and CNN deferral)
+
+**Source:** [30 Nov ONNX/FlashAttention/GPU MCQ handover](lesson_logs/aims5702/quiz2_onnx_flashattention_gpu_mcq_2026_11_30.md), reported dedicated tutor assessment. **CP16 ONNX taught and independently attempted but integrated code *partial/non-executable***: export positional API, four lecturer configs, named I/O, dynamic axes, ONNX validation, reference inference and `assert_allclose` largely recalled cold, but missed commas/`=` syntax, CPUExecutionProvider, `session.run` `[0]`, consistent session variable, current question graph names and random test batch. Targeted repairs successful **after teaching**; **one new cold full scaffold Tuesday**. Static review only, no ONNX export executed.
+
+**CP22 FlashAttention conceptual Q1 coverage:** standard attention intermediate, HBM/fusion/tiling, global softmax, running max/stability taught; **all six relevant MCQs 6/6 after teaching**. No need for further full online-softmax derivation or implementation (reported lecturer exclusion); advanced running numerator rescaling not fully secure but low priority at quiz scope.
+
+**Technical attendance Q1:** all **27/27 L09-classified items attempted; 26/27 first submissions correct**, including **21/22 exact-original-option** and **5/5 new-option concept-switch**. **AQ18-V01** confused Tensor Core with general ALU; immediately taught and later related responses correct **after feedback**. This is **sequential coached practice, not blind timed**. All 27 exact IDs appear in the session log and should not be reused as *unseen* Wednesday questions. Delayed one-question Tensor Core/ALU/warp scheduler contrast recommended.
+
+**CNN/FC:** only introductory convolution/receptive-field and parameter-sharing exposition; **no independent CNN answer, FC full-network shapes, CNN→Pool→Flatten→Linear parameter-counting assessment or CNN architecture question** on Monday. Resume with single-channel 3×3 filter versus larger input-resolution recall and complete at least one unfamiliar full FC and one unfamiliar CNN worksheet. **Tuesday** must protect CNN/FC calculations and L06 Transformer conceptual review while timeboxing ONNX/PyCUDA/Triton cold integration and a short A05 GEMM fragment check. **Wed 2 Dec** full 60-minute mock; Q2/Q6 remain undisclosed conceptual questions, do not mislabel them as known FC/CNN questions. **No topic statuses promoted**; no code executed during tutor window.
+
+---
 
 ## Current handover — 29 Nov (AIMS5702 Triton and CUDA continuation)
 

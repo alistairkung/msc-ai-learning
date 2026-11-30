@@ -2,6 +2,20 @@
 
 This is a prioritisation and tracking grid, **not automatic mastery**. The audited study inventory remains **45 conceptual competency families + 23 coding/reasoning patterns** grouped from the 699-entry syllabus audit. For new preselected atomic IDs use the original master audit where available.
 
+## Actual evidence ledger — 30 Nov ONNX, FlashAttention, L09 MCQs
+
+[Full 30 Nov attempt-level report and all 27 used bank IDs](../quiz2_onnx_flashattention_gpu_mcq_2026_11_30.md). All coding reviewed statically, not executed; sequential MCQs had feedback after each attempt, so 26/27 first-submission correct is **not** a blind mock.
+
+| Master CP / area | New evidence | Remaining test |
+|---|---|---|
+| **CP16 — ONNX** | Portable graph/export/runtime taught; many components recalled without scaffolding; **full integrated new model answer partial** (wrong `opset_version-`, commas, provider, test batch, I/O names, `[0]`) | One fresh cold complete export→validation→ORT inference→numeric check; compare exact current names and shapes |
+| **CP22 — FlashAttention** | Concepts complete at lecturer MCQ level, **6/6 relevant bank items correct**; QKᵀ `128×128`, fusion and tiling reasoned independently | Do **not** drill full online-softmax formulas or FlashAttention kernel (reported excluded) |
+| **L09 technical MCQs** | **27/27 L09-primary variants attempted**, **26/27 first submissions correct**; 21/22 exact-original-options and 5/5 newly authored choices | All IDs now used; **AQ18-V01** ALU vs Tensor Core misconception repaired immediately; delayed cold hardware recall |
+| **L05 CNN and FC whole networks** | Intro convolution/parameter sharing taught; **no CNN question attempted** | Multi-channel convolution, conv/pool/flatten/FC shapes/weights/bias/counts, at least 1 unseen FC and 1 unseen CNN worksheet; architecture questions and transfer learning |
+| **CP17/18/19/20 GPU coding** | No new code assessment in Monday ONNX/MCQ session; Sunday statuses remain | Timeboxed cold PyCUDA 1D/2D, Triton 1D/2D, CP20 key padded-B/transposition/broadcast/reduction blanks |
+
+**Mock freshness:** bank L09 variants **AQ03-V01/V02, AQ14-V01/V02, X18/X19, AQ12-V01/V02, AQ13-V01..V04, AQ15-V01/V02, AQ16-V01/V02, X17, AQ17-V01..V04, X16, AQ18-V01..V04 and X15** have all been seen. Do not count them as fresh Wednesday cold questions. The bank's 27-L09 and 19-L07 frequency is *authored variant count*, not lecturer exam topic odds.
+
 ## Actual evidence ledger — 29 Nov GPU continuation
 
 **Source:** [29 Nov GPU/Triton handover](../quiz2_gpu_triton_continuation_2026_11_29.md). Static code review, not actual GPU execution; don't infer exact tested AQ questions or delayed mastery.
@@ -38,8 +52,8 @@ This is a prioritisation and tracking grid, **not automatic mastery**. The audit
 - **27 Nov:** CP01–03 tensor consolidation *reported* in user handover (mixed transfer 4/5 cold; final `argmax` repair guided); CP04 interpolation deprioritised. Teach ethics EU/HK/China and begin altered-attendance daily drills.
 - **28 Nov ACTUAL:** GPU conceptual teaching and substantial 1D/2D CP17/18 PyCUDA coding; late integrated **ceiling-division failure**, independent `SourceModule` not tested. ONNX not done; Triton intro only; FlashAttention untouched.
 - **29 Nov ACTUAL:** CUDA ceiling division and 2D Python wrapper independently correct, kernel guard corrected after teaching. Triton 1D/2D code extensively practised with minor API/syntax errors; CP20 matrix multiplication taught via worked example. **FlashAttention (CP22) and ONNX coding (CP16) NOT attempted**.
-- **30 Nov:** **CP05–11 foundational layers** (preserved); add a separate bounded ONNX export/verification session and short FlashAttention conceptual lesson if energy permits; mandatory **2 independent unfamiliar FC network worksheets + 2 independent CNN→pool→flatten→FC network worksheets**, with per-layer shapes/weight/bias/parameter counts; stable softmax, cross-entropy, training loop (time permitting).
-- **1 Dec:** **CP12–15 Transformer conceptual slide review** (user says rusty), finish ONNX/FlashAttention if still untested, and brief delayed CUDA integrated kernel / 2D Triton syntax + FC/CNN retrieval. Preserve lecture scope and limit broad GEMM implementation.
+- **30 Nov ACTUAL:** ONNX export/verification taught (integrated cold partial), FlashAttention MCQ concept checked 6/6, **27 L09 MCQs 26/27 first responses**. FC/CNN full-network math and architecture review **not done**; mandatory **2 independent unfamiliar FC network worksheets + 2 independent CNN→pool→flatten→FC network worksheets**, with per-layer shapes/weight/bias/parameter counts; stable softmax, cross-entropy, training loop (time permitting).
+- **1 Dec updated:** **FC/CNN full-network numerics first** (at least 1 unseen FC + 1 CNN), L06 Transformer concepts weighted for rustiness, **short ONNX + CUDA 1D/2D + Triton 1D/2D cold checks**, CP20 key GEMM fragments and Tensor Core/ALU recall if capacity. FlashAttention **done at MCQ level**; no retutorial.
 - **2 Dec:** full 60-min exam-shaped mock; 3 Dec light recall/assessment.
 
 ## Mandatory weight and output checkpoints (retained, moved to Monday)

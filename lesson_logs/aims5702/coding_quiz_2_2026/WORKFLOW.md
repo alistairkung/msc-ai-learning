@@ -1,5 +1,7 @@
 # AIMS5702 Quiz 2 — tutor operating contract, revised after lecturer guidance
 
+**Attempt history update (30 Nov):** all **27 technical L09-primary bank IDs** in [30 Nov session evidence](../quiz2_onnx_flashattention_gpu_mcq_2026_11_30.md) have been used; **26/27 first submissions correct in sequential coached order, not blind timed**. Do **not** reuse these as 'unseen' mock items. Earlier Friday non-GPU assessment attempted 16 additional variants, recorded separately in coordinator handover. FlashAttention 6/6 subset already tested. AQ18-V01 Tensor Core vs ALU requires a changed delayed recall, not just a repeated letter. L09 variant count is authored bank distribution, not exam allocation.
+
 **Current question source:** For daily technical MCQs, load [ATTENDANCE_SWITCH_BANK.md](ATTENDANCE_SWITCH_BANK.md), selecting **unseen exact-option** variants; only open [ATTENDANCE_SWITCH_KEY.md](ATTENDANCE_SWITCH_KEY.md) after the student's first answer. Give changed stems one at a time, and do not accidentally reveal keys with the question. The separate **concept-switch** X items test sibling concepts, including U-Net; their answer choices were newly authored and **are not** covered by the lecturer's exact-option claim. Do not make all eight technical practice questions simple memory of yesterday's correct letter.
 
 
