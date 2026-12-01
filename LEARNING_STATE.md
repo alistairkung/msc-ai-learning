@@ -1,8 +1,16 @@
 # Learning State — Current Handover
 
-_Last maintained: 2026-11-30. Learning evidence through 2026-11-30._
+_Last maintained: 2026-12-01. Learning evidence through 2026-12-01._
 
 Read `SESSION_WORKFLOW.md` and `TUTORING_CALIBRATION.md`. `learning_progress.yaml` is the structured projection, not a transcript. Midterm evidence: `lesson_logs/aims5701/midterm_revision_2026_11_14_15.md`. **Exact new-chat tutoring instructions:** `lesson_logs/aims5701/tutoring_handover_2026_11_15.md`.
+
+## Current handover — 1 Dec (AIMS5702 delayed coding recall)
+
+[Full Tuesday coding handover](lesson_logs/aims5702/quiz2_coding_recall_2026_12_01.md). **Delayed independent coding recall weaker than coached end-of-lesson performance**, with substantial exhaustion reported. **CP17 PyCUDA 1D kernel** correct in a provided scaffold; host wrapper partial (compiler/name, NumPy output, ceil division, scalar and length argument omissions corrected after teaching). **CP18 PyCUDA 2D** indexing, flatten, operation, grid and ceil largely correct but row index multiplier, guard height/width, C syntax, output allocation and argument list needed correction. **CP19 Triton 1D/2D** requested refresher before implementation: core offsets/masks/loads/stores/launch reconstructed **after teaching**, not cold. **CP16 ONNX** requested refresher: export correct after refresher, runtime verification partial (wrong `onnx` library namespace, session path, `run(...)[0]`, NumPy assertion and conversion). **CP20 Triton GEMM** five kernel chunks practised; final combined kernel **partial** due program ID and row-major A/BT/C dimension mistakes, despite correct broadcast/reduction; wrapper reviewed only. No CUDA/Triton/ONNX execution, all static checks.
+
+**Priorities now:** protect performance before the Thu 3 Dec quiz; no more full comprehensive GPU tutorials. Wed 2 Dec mock if energy permits; otherwise 15–30min targeted code blanks and short unfamiliar conceptual/shape questions. Only review known error patterns. Transformer and blind delayed CNN network are still unverified in this coding window. **No mastery statuses promoted**.
+
+---
 
 ## Evening update — 30 Nov (AIMS5702 CNN essential review completed)
 

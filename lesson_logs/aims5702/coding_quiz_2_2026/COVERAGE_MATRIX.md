@@ -2,6 +2,21 @@
 
 This is a prioritisation and tracking grid, **not automatic mastery**. The audited study inventory remains **45 conceptual competency families + 23 coding/reasoning patterns** grouped from the 699-entry syllabus audit. For new preselected atomic IDs use the original master audit where available.
 
+## Actual coding evidence — 1 Dec
+
+[Detailed Tuesday first-attempt and assisted coding record](../quiz2_coding_recall_2026_12_01.md). **No code was executed.** Fatigue reported; preserve cold-vs-guided distinctions.
+
+| Master pattern | Evidence | Still risky |
+|---|---|---|
+| **CP17** | 1D CUDA kernel body correct **within scaffold**; wrapper required repair | `SourceModule`, `get_function`, NumPy output, ceil division, scalar conversions, N parameter, variable names |
+| **CP18** | 2D col/flat index and operation and grid mostly cold-correct | Wrong row multiplier, height/width guard, C semicolons, wrapper argument completeness |
+| **CP19** | Triton 1D/2D offsets/masks/loads/stores/launch successful **after refresher** | No first-attempt cold full implementation; missing arithmetic, combined-mask syntax and indentation |
+| **CP16** | ONNX export correct **after refresher** | Runtime `onnx` namespace, session filename, `run(...)[0]`, NumPy compare and output conversion |
+| **CP20** | Triton GEMM all 5 chunks practised; pairwise broadcasting/reduction correct in drills | Final combined kernel partial (program ID and A/BT/C width choices); full wrapper only viewed |
+| **L05/L06** | No new assessment in Tuesday *coding* window | Blind CNN whole-network, Transformer core concepts still need independent checks if capacity |
+
+No durable mastery claims from guided repairs. User's capacity constraints warrant short exam-shaped revision rather than further long implementation tutorials.
+
 ## Evening evidence update — 30 Nov CNN review
 
 [Full tutor record and solved network](../quiz2_cnn_evening_2026_11_30.md). L05 essential convolution/multichannel/channel conventions, pooling/flatten, linear/parameter counting, ResNet/U-Net, segmentation/classification and transfer-learning topics **taught**. Unfamiliar complete network **9,581 total params independently correct**, but first-attempt per-layer shape/weight syntax needed explanations during the sequence. **Not a blind end-to-end calculation pass**; no CNN attendance MCQ IDs used.
@@ -59,7 +74,7 @@ This is a prioritisation and tracking grid, **not automatic mastery**. The audit
 - **28 Nov ACTUAL:** GPU conceptual teaching and substantial 1D/2D CP17/18 PyCUDA coding; late integrated **ceiling-division failure**, independent `SourceModule` not tested. ONNX not done; Triton intro only; FlashAttention untouched.
 - **29 Nov ACTUAL:** CUDA ceiling division and 2D Python wrapper independently correct, kernel guard corrected after teaching. Triton 1D/2D code extensively practised with minor API/syntax errors; CP20 matrix multiplication taught via worked example. **FlashAttention (CP22) and ONNX coding (CP16) NOT attempted**.
 - **30 Nov ACTUAL (including evening):** ONNX export/verification taught (integrated cold partial), FlashAttention concept 6/6, **27 L09 MCQs 26/27**. CNN essentials and **one feedback-assisted full CNN network** completed (total 9,581 cold correct); **blind CNN + separate FC-only calculation not yet done**; mandatory **2 independent unfamiliar FC network worksheets + 2 independent CNN→pool→flatten→FC network worksheets**, with per-layer shapes/weight/bias/parameter counts; stable softmax, cross-entropy, training loop (time permitting).
-- **1 Dec updated:** **FC/CNN full-network numerics first** (at least 1 unseen FC + 1 CNN), L06 Transformer concepts weighted for rustiness, **short ONNX + CUDA 1D/2D + Triton 1D/2D cold checks**, CP20 key GEMM fragments and Tensor Core/ALU recall if capacity. FlashAttention **done at MCQ level**; no retutorial.
+- **1 Dec ACTUAL (coding session):** PyCUDA 1D kernel correct in scaffold, 2D partial; Triton 1D/2D and ONNX assessed **after refreshers**; GEMM chunks guided, combined partial. CNN/Transformer work not assessed in that session. No code executed. FlashAttention remains done at MCQ level.
 - **2 Dec:** full 60-min exam-shaped mock; 3 Dec light recall/assessment.
 
 ## Mandatory weight and output checkpoints (retained, moved to Monday)

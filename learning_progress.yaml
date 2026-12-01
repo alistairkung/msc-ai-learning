@@ -3,17 +3,17 @@ schema_version: 2
 meta:
   title: Learning Atlas
   subtitle: MSc AI
-  reviewed_on: '2026-11-30'
-  evidence_through: '2026-11-30'
+  reviewed_on: '2026-12-01'
+  evidence_through: '2026-12-01'
   repository: alistairkung/msc-ai-learning
   source_ref: 990ac3d2e8c5f458b49bac445cb5c30c0c0274b1
   review_note: >-
-    30 Nov AIMS5702 ONNX cold integrated code partial, FlashAttention
-    concepts covered (6/6), all 27 L09 MCQs attempted (26/27
-    sequential first submissions). Evening CNN lesson and one full
-    network calculation completed with feedback (correct 9581 total).
-    Blind integrated CNN, FC-only transfer, Transformer review and cold
-    ONNX/GPU code are still unverified. No mastery statuses promoted.
+    1 Dec delayed coding rehearsal: PyCUDA scaffolded kernel mostly
+    correct but wrapper and bounds errors remain. Triton and ONNX
+    required refreshers, so no cold complete integrated attempts.
+    Guided A05 Triton GEMM chunks reconstructed but combined kernel
+    still had dimension/API errors. No code executed; no mastery
+    statuses promoted. Continue only bounded exam-shaped recall.
   stale_after_days: 21
 sources:
   aims5701_readiness_20261125:
@@ -24,7 +24,10 @@ sources:
     sha: 56eb618feba0a821648b4530429d0ef3287f5771
   state:
     path: LEARNING_STATE.md
-    sha: 94164f0fdd21b6aa30f91cf197ce55413fbfd5a8
+    sha: 86fb3d500e9620722a349690d6f2e66954499a88
+  aims5702_coding_recall_20261201:
+    path: lesson_logs/aims5702/quiz2_coding_recall_2026_12_01.md
+    sha: 23d9bd4c7803f4dcc5417201ec2e36b39c5e1029
   aims5702_cnn_evening_20261130:
     path: lesson_logs/aims5702/quiz2_cnn_evening_2026_11_30.md
     sha: 3323158d053d1aedeb08efd12f9b8e0e409198da
